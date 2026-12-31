@@ -1,17 +1,17 @@
 {
   "schema_version": 1,
-  "version": "0.7.6",
-  "edition": "v0.7.6",
-  "generated_at": "2026-11-23T01:50:42Z",
-  "source_sha256": "b1adc1e8af69efbbfe483c8c1fdaebd30c1e9733779fcd777ffdab34ed7c6449",
+  "version": "0.7.7",
+  "edition": "v0.7.7",
+  "generated_at": "2026-12-31T20:18:44Z",
+  "source_sha256": "910ec6677220ccbc5d1cb6321cf2aab32aef1358879b38fd835002f9880cea6a",
   "artifacts": {
     "pdf": {
-      "file": "MVPFy-Guia-do-Usuario-v0.7.6.pdf",
-      "sha256": "debf7d716a6c83e4b0ca2cab7fcfa1cb6f139ec9d7a4f673191aae42d16427fa"
+      "file": "MVPFy-Guia-do-Usuario-v0.7.7.pdf",
+      "sha256": "2bcb28437f7fd3c6282037df0a3bf390d9030bd1d871524841db5951e0265f4e"
     },
     "epub": {
-      "file": "MVPFy-Guia-do-Usuario-v0.7.6.epub",
-      "sha256": "98bdd9c724586d81507775b1ec83cef2197a25bddc2cbfcc363a64c32c4c43ff"
+      "file": "MVPFy-Guia-do-Usuario-v0.7.7.epub",
+      "sha256": "cd5acca9f271f335deae2389d1562f8d8266462447fa1affdf5f7306061e9241"
     }
   }
 }
